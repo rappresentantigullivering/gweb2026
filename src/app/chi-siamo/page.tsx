@@ -14,7 +14,6 @@ export default function ChiSiamoPage() {
       {/* PAGE HERO */}
       <div className={styles.pageHero}>
         <div className={`container ${styles.pageHeroInner}`}>
-          <span className="section-tag section-tag-white">La nostra storia</span>
           <h1>Chi siamo</h1>
           <p>Dal 1987, dalla stessa parte: quella dellɜ studenti.</p>
         </div>
@@ -34,7 +33,7 @@ export default function ChiSiamoPage() {
                 decentrate dell&apos;Ateneo.
               </p>
               <p>
-                I principi che guidano il nostro impegno sono: la <strong>difesa dei diritti</strong> della
+                I principi che guidano il nostro impegno sono: la <strong>difesa dei diritti</strong>{" "}della
                 componente studentesca, la tutela del diritto allo studio e la promozione di un&apos;università
                 <strong> pubblica, gratuita, accessibile e di qualità</strong>.
               </p>
@@ -73,7 +72,6 @@ export default function ChiSiamoPage() {
       <section className={`section section-light`}>
         <div className="container">
           <div className="section-header text-center">
-            <span className="section-tag">La rete nazionale</span>
             <h2>Unione degli Universitari</h2>
             <div className="divider-red divider-red-center" />
           </div>

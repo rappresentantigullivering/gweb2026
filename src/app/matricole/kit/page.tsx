@@ -12,7 +12,7 @@ export default function KitPage() {
     <>
       <div className={styles.hero}>
         <div className="container">
-          <span className="section-tag section-tag-white">Kit dellə Studentə 2025-2026</span>
+          <span className="section-kicker section-kicker-white">Kit dellə Studentə 2025-2026</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem', fontSize: 'clamp(2.5rem, 6vw, 4rem)' }}>
             Benvenutə all&apos;UNIVPM!
           </h1>

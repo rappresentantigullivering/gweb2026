@@ -46,7 +46,7 @@ export default function GulliverRockPage() {
       <div className={styles.hero}>
         <div className={styles.heroCurve} />
         <div className="container">
-          <span className="section-tag section-tag-white">Dal 1993 · Live Music Festival</span>
+          <span className="section-kicker section-kicker-white">Dal 1993 · Live Music Festival</span>
           <h1 className={styles.heroTitle}>GULLIVER ROCK</h1>
           <p className={styles.heroSub}>
             Musica, cultura e socialità. Il festival musicale indipendente organizzato interamente dalla componente studentesca.
@@ -67,11 +67,10 @@ export default function GulliverRockPage() {
         <div className="container" style={{ maxWidth: '1000px' }}>
           <div className={styles.aboutGrid}>
             <div className={styles.aboutText}>
-              <span className="section-tag">Il Festival</span>
               <h2>Un festival nato dalla comunità</h2>
               <div className="divider-red" />
               <p className={styles.paragraph}>
-                Il <strong>Gulliver Rock</strong> è lo storico festival musicale gratuito organizzato ogni anno dalla nostra associazione. Questo evento rappresenta un&apos;importante occasione di aggregazione per la componente studentesca e tutta la cittadinanza di Ancona.
+                Il <strong>Gulliver Rock</strong>{" "}è lo storico festival musicale gratuito organizzato ogni anno dalla nostra associazione. Questo evento rappresenta un&apos;importante occasione di aggregazione per la componente studentesca e tutta la cittadinanza di Ancona.
               </p>
               <p className={styles.paragraph}>
                 Giunto alla sua <strong>trentatreesima edizione</strong>, il festival si distingue per la sua capacità di unire musica dal vivo, cultura e impegno sociale, offrendo non solo concerti ad alto livello ma anche aree food & drink, stand informativi e spazi dedicati alle realtà giovanili locali.
@@ -110,7 +109,6 @@ export default function GulliverRockPage() {
       <section className={styles.eventSection} id="edizione-2026">
         <div className="container">
           <div className="text-center" style={{ marginBottom: '3.5rem' }}>
-            <span className="section-tag">Ultima Edizione</span>
             <h2>XXXIII Edizione - 2026</h2>
             <div className="divider-red divider-red-center" />
           </div>
@@ -219,7 +217,6 @@ export default function GulliverRockPage() {
       <section className={styles.lineupSection}>
         <div className="container" style={{ maxWidth: '1000px' }}>
           <div className="text-center" style={{ marginBottom: '3.5rem' }}>
-            <span className="section-tag">Gli Artisti</span>
             <h2>Protagonisti sul palco</h2>
             <div className="divider-red divider-red-center" />
           </div>
@@ -262,7 +259,6 @@ export default function GulliverRockPage() {
       <section className={styles.archiveSection} id="edizioni">
         <div className="container" style={{ maxWidth: '960px' }}>
           <div className="text-center" style={{ marginBottom: '3.5rem' }}>
-            <span className="section-tag">Storia</span>
             <h2>Edizioni Precedenti</h2>
             <div className="divider-red divider-red-center" />
           </div>

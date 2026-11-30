@@ -12,7 +12,6 @@ export default function ArchivioPage() {
     <>
       <section className={styles.hero}>
         <div className="container">
-          <span className="section-tag section-tag-white">Memoria storica</span>
           <h1>Archivio Gulliver</h1>
           <p>
             Le versioni passate del sito, conservate nel loro aspetto originale

@@ -219,23 +219,28 @@ p {
   margin-bottom: 3rem;
 }
 
-.section-tag {
-  display: inline-block;
-  background: var(--red-soft);
-  color: var(--red-primary);
+/* ── DICITURA SOPRA UN TITOLO ──────────────────────────────
+   Sostituisce .section-tag, la pillola colorata che stava sopra
+   quasi ogni titolo del sito. Nella maggior parte dei casi ripeteva
+   il titolo stesso ed e' stata tolta; e' rimasta solo dove dice
+   qualcosa che non c'e' altrove nella pagina — le date di voto, il
+   tipo di programma, l'anno di fondazione del festival — e li' e'
+   diventata testo.
+
+   Si usa sopra i fondi scuri degli hero. Prima di usarla su fondo
+   chiaro serve una variante scura: il bianco su bianco non si legge. */
+.section-kicker {
+  display: block;
   font-family: var(--font-heading);
-  font-size: 0.8rem;
+  font-size: 0.82rem;
   font-weight: 700;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
-  padding: 0.35rem 1rem;
-  border-radius: var(--radius-full);
-  margin-bottom: 1rem;
+  margin-bottom: 0.9rem;
 }
 
-.section-tag-white {
-  background: rgba(255,255,255,0.15);
-  color: var(--white);
+.section-kicker-white {
+  color: rgba(255, 255, 255, 0.8);
 }
 
 /* ── CARD BASE ── */

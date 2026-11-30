@@ -22,7 +22,7 @@ export default function PropostePage() {
           clipPath: 'ellipse(55% 100% at 50% 100%)',
         }} />
         <div className="container">
-          <span className="section-tag section-tag-white">Consiglio Studentesco</span>
+          <span className="section-kicker section-kicker-white">Consiglio Studentesco</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem', fontSize: 'clamp(2rem, 4.5vw, 3rem)' }}>
             Le nostre proposte
           </h1>

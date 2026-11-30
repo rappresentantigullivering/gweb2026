@@ -26,7 +26,6 @@ export default function Gulliver46Page() {
           clipPath: 'ellipse(55% 100% at 50% 100%)',
         }} />
         <div className="container" style={{ position: 'relative', zIndex: 1 }}>
-          <span className="section-tag section-tag-white" style={{ margin: '0 auto 1rem' }}>Elezioni Studentesche</span>
           <h1 style={{ 
             fontSize: 'clamp(2.5rem, 5vw, 4rem)', 
             marginBottom: '1rem',

@@ -23,7 +23,6 @@ export default function Kit26Page() {
           clipPath: 'ellipse(55% 100% at 50% 100%)',
         }} />
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
-          <span className="section-tag section-tag-white">Anno Accademico 2026/2027</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem', fontSize: 'clamp(2.2rem, 5vw, 3.8rem)', fontWeight: 900 }}>
             Kit dello Studente 2026
           </h1>

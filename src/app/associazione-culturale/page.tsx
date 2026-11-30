@@ -22,7 +22,6 @@ export default function AssociazionePageWrapper() {
           clipPath: 'ellipse(55% 100% at 50% 100%)',
         }} />
         <div className="container">
-          <span className="section-tag section-tag-white">Dal 1987</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem', fontSize: 'clamp(2rem, 4.5vw, 3rem)' }}>
             Associazione Culturale
           </h1>

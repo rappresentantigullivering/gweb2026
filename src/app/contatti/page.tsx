@@ -64,7 +64,6 @@ export default function ContattiPage() {
     <>
       <div className={styles.hero}>
         <div className={`container ${styles.heroInner}`}>
-          <span className="section-tag section-tag-white">Informazioni, Domande o Proposte</span>
           <h1>Contattaci</h1>
           <p>Vuoi far parte dell&apos;Associazione?</p>
         </div>
@@ -140,7 +139,6 @@ export default function ContattiPage() {
       <section className="section section-light" id="aulette">
         <div className="container">
           <div style={{ textAlign: "center", marginBottom: "3rem" }}>
-            <span className="section-tag" style={{ margin: "0 auto 1rem auto" }}>Le nostre sedi</span>
             <h2>Vieni a trovarci in Auletta</h2>
             <div className="divider-red" style={{ margin: "1rem auto" }} />
             <p style={{ maxWidth: "600px", margin: "0 auto" }}>Siamo presenti in tutte le facoltà dell&apos;UNIVPM. Vieni a trovarci!</p>

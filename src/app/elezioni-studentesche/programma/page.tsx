@@ -28,7 +28,7 @@ export default function ProgrammaPage() {
       {/* HERO */}
       <div className={styles.hero}>
         <div className={`container ${styles.heroInner}`}>
-          <span className="section-tag section-tag-white">Elezioni 12-13-14 Maggio 2026</span>
+          <span className="section-kicker section-kicker-white">Elezioni 12-13-14 Maggio 2026</span>
           <h1>Il nostro programma elettorale</h1>
         </div>
       </div>
@@ -37,7 +37,6 @@ export default function ProgrammaPage() {
       <section className="section">
         <div className="container">
           <div className="section-header">
-            <span className="section-tag">Programma Generale</span>
             <h2>Il nostro impegno per l&apos;Ateneo</h2>
             <div className="divider-red" />
           </div>
@@ -62,7 +61,6 @@ export default function ProgrammaPage() {
       <section className={`section section-light`} id="facolta">
         <div className="container">
           <div className="section-header">
-            <span className="section-tag">Programmi Locali</span>
             <h2>I nostri programmi per le Facoltà e i Dipartimenti</h2>
             <div className="divider-red" />
           </div>

@@ -53,7 +53,6 @@ export default function HomePage() {
       <section className={`${styles.about}`} id="about">
         <div className="container">
           <div className={styles.aboutHeader}>
-            <span className="section-tag">Chi siamo</span>
             <h2>GULLIVER</h2>
             <div className="divider-red" />
             <p className={styles.aboutIntro}>
@@ -114,7 +113,6 @@ export default function HomePage() {
       <section className={styles.matricoleBanner} id="matricole-banner">
         <div className={`container ${styles.matricoleBannerInner}`}>
           <div>
-            <span className="section-tag">Nuovɜ studentɜ</span>
             <h2>Sei una matricola?</h2>
             <p>Tutto quello che ti serve per iniziare al meglio: guide, gruppi e contatti.</p>
           </div>
@@ -137,7 +135,6 @@ export default function HomePage() {
       {/* ── CTA FINALE ── */}
       <section className={`section text-center ${styles.ctaSection}`} id="cta-finale">
         <div className="container">
-          <span className="section-tag">Unisciti a noi</span>
           <h2>Vuoi fare la differenza?</h2>
           <div className="divider-red divider-red-center" />
           <p style={{ maxWidth: '560px', margin: '0 auto 2.5rem' }}>

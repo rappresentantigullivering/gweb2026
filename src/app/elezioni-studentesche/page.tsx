@@ -36,7 +36,6 @@ export default function ElezioniPage() {
       <section className="section">
         <div className="container">
           <div className="section-header text-center">
-            <span className="section-tag">La campagna</span>
             <h2>Il Manifesto</h2>
             <div className="divider-red divider-red-center" />
           </div>

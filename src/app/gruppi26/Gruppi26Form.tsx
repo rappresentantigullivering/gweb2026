@@ -176,7 +176,6 @@ export default function Gruppi26Form() {
     <>
       <div className={styles.hero}>
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
-          <span className="section-tag section-tag-white">Anno Accademico 2026/2027</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem', fontSize: 'clamp(2.2rem, 5vw, 3.8rem)', fontWeight: 900 }}>
             Gruppi Matricole 2026 - 2027
           </h1>

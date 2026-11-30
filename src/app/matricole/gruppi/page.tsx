@@ -12,7 +12,6 @@ export default function GruppiPage() {
     <>
       <div className={styles.hero}>
         <div className="container">
-          <span className="section-tag section-tag-white">Rimani in contatto</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem', fontSize: 'clamp(2.5rem, 6vw, 4rem)' }}>
             Gruppi WhatsApp Matricole
           </h1>

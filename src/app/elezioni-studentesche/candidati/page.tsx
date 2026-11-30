@@ -1010,7 +1010,7 @@ export default function CandidatiPage() {
     <>
       <div className={styles.hero}>
         <div className={`container`}>
-          <span className="section-tag section-tag-white">Elezioni 12-13-14 Maggio 2025</span>
+          <span className="section-kicker section-kicker-white">Elezioni 12-13-14 Maggio 2025</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem' }}>
             I nostri candidati
           </h1>

@@ -22,7 +22,6 @@ export default function ConvenzioniPage() {
           clipPath: 'ellipse(55% 100% at 50% 100%)',
         }} />
         <div className="container">
-          <span className="section-tag section-tag-white">Per gli studenti UNIVPM</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem', fontSize: 'clamp(2rem, 4.5vw, 3rem)' }}>Convenzioni</h1>
           <p style={{ color: 'rgba(255,255,255,0.75)', marginTop: '0.75rem', fontSize: '1.1rem' }}>
             Sconti, agevolazioni e vantaggi per gli studenti.

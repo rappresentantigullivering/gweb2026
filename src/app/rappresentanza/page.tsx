@@ -22,7 +22,7 @@ export default function RappresentanzaPage() {
           clipPath: 'ellipse(55% 100% at 50% 100%)',
         }} />
         <div className="container">
-          <span className="section-tag section-tag-white">Prima lista d&apos;Ateneo</span>
+          <span className="section-kicker section-kicker-white">Prima lista d&apos;Ateneo</span>
           <h1 style={{ color: 'var(--white)', marginTop: '1rem', fontSize: 'clamp(2rem, 4.5vw, 3rem)' }}>
             Rappresentanza Studentesca
           </h1>
@@ -39,7 +39,7 @@ export default function RappresentanzaPage() {
               <h2>Come operiamo</h2>
               <div className="divider-red" />
               <p style={{ lineHeight: 1.85, marginBottom: '1.25rem' }}>
-                Siamo presenti in tutti gli <strong>organi collegiali</strong> dell&apos;UNIVPM: Senato Accademico, 
+                Siamo presenti in tutti gli <strong>organi collegiali</strong>{" "}dell&apos;UNIVPM: Senato Accademico, 
                 Consiglio di Amministrazione, Consigli di Facoltà e Dipartimento, Consigli di Corso e 
                 Commissioni Paritetiche.
               </p>

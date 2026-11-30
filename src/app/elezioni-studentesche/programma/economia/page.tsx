@@ -26,7 +26,7 @@ export default function EconomiaPage() {
           clipPath: 'ellipse(55% 100% at 50% 100%)',
         }} />
         <div className="container" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-          <span className="section-tag section-tag-white" style={{ background: 'rgba(255,255,255,0.2)', backdropFilter: 'blur(4px)' }}>Programma di Facoltà</span>
+          <span className="section-kicker section-kicker-white">Programma di Facoltà</span>
           <h1 style={{ color: '#fff', marginTop: '2rem', fontSize: 'clamp(2.2rem, 5vw, 3.5rem)', fontWeight: 800, textAlign: 'center', textTransform: 'uppercase' }}>
             Economia
           </h1>
